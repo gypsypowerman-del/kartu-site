@@ -18,6 +18,7 @@ const pages = {
   "riverside-apartment": "beregovoy-19",
   "jewellery-studio": "jewellery-studio-01",
   "city-bay": "city-bay-13",
+  "the-study": "the-study-03",
   "family-house": "family-house-13",
   "sea-side": "sea-side-01",
 };

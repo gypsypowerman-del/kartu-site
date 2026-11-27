@@ -2,6 +2,14 @@
  *  Proposed 12/11, approved by the client the same day ("slightly shorter" — this is the shortened set).
  *  Read by screen readers and Google Images; never shown on the page. A missing entry falls back to "<Project> — view N". */
 export const photoAlt: Record<string, string> = {
+  // The Study (27/11, proposed — awaiting the client's OK like the 12/11 set)
+  "the-study-02": "Green study with library, sofa and desk",
+  "the-study-03": "Mirrored library shelves and curved sofa",
+  "the-study-04": "Sculptural desk by a tall curtained window",
+  "the-study-05": "Brass chandelier above a leather armchair",
+  "the-study-06": "Desk and woven armchairs by the window",
+  "the-study-07": "Leather armchair beside a sculptural wall piece",
+  "the-study-08": "Green joinery and textured wall under a chandelier",
   "city-bay-14": "Dining table with blue chairs and white pendant",
   "city-bay-13": "Kitchen with terrazzo splashback and twin pendants",
   "city-bay-17": "Glass carafe on the oak dining table",

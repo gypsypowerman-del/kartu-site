@@ -124,3 +124,12 @@ Use the same names in components, CSS classes and when discussing fixes.
 - Privacy address: client wants it removed unless required. E-Commerce Regs 2002 reg 6 asks for a geographic address on a business website (not necessarily home; a business/virtual office address works) → kept for now, options sent to the project lead.
 - Alt text (client approved 12/11, shortened set): `src/content/alt-text.ts`, keyed by web file name; ImmersiveProject uses `altFor(src)`, falling back to "<Project> — view N" for photos without an entry. **Every new project photo gets an entry** (English, ~6 words, what is shown — no place names).
 - Privacy address: the client decided to keep it (12/11).
+
+## Client revisions 27/11 — new project "The Study" (PDF "KARTÚ The Study — Website Update & Project Page Specification" + "Concept 1.zip")
+- Seventh project, slug `the-study`, concept-only (renders): Year 2025, 37 sqm, scope "Concept Interior Design — Concept Development, Spatial Planning". Subtitle "A private London retreat for thought and creativity." is the intro lead (`concept`).
+- Files keep the client's numbers: `the-study-NN` = `NN.jpg` / `NN copy.jpg` (02 copy = 02, 03 copy = 03 — byte-identical). 02_2 not used. Encoded with the `images.mjs` settings and merged into photo-meta.json (originals 1000×1250 / 1770×1000, so the 1600/2400 variants are capped at the original width).
+- Hand-tuned sequence in immersive.ts: intro 03 · full 02 · Concept (black) with 07 **on the left** (spec; the other projects have the Concept text first) · row 04/06 · Story (sky) with 05 · 08 last. Home card = 03, Projects page = 02 + 03.
+- **One sequence everywhere** (spec §9): SB, Jewellery, City Bay, The Study, Family House, Riverside, Sea-side — `homeOrder` is now `indexOrder` (Home previously had Riverside before Family House). Last still wraps to first.
+- Meta description: concept-only scopes no longer say "from concept to implementation".
+- Alt text for the-study-* proposed, awaiting the client's OK.
+- Flagged: spec §8 calls 08.jpg "the final portrait image", but the file is landscape (1770×1000) → shown whole at full width. Seven projects on the Home rail — still under the ~8 limit noted above.

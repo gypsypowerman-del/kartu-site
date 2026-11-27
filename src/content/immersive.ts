@@ -7,6 +7,7 @@ import type { Project } from "./types";
 
 const sb = (n: number) => `/images/photos/shepherds-bush-${String(n).padStart(2, "0")}.jpg`;
 const bg = (n: number) => `/images/photos/beregovoy-${String(n).padStart(2, "0")}.jpg`;
+const ts = (n: number) => `/images/photos/the-study-${String(n).padStart(2, "0")}.jpg`;
 const ss = (n: number) => `/images/photos/sea-side-${String(n).padStart(2, "0")}.jpg`;
 
 export type PanelKind = "intro" | "concept" | "story";
@@ -25,6 +26,18 @@ export type ImmersiveRow =
   | { kind: "row"; images: string[] };
 
 export const immersive: Record<string, ImmersiveRow[]> = {
+  // The Study, client spec 27/11 — by the client's file names (the-study-NN = NN.jpg / "NN copy.jpg").
+  // Unlike the other pages, the spec puts the Concept photo on the left (panel right), like Project Story.
+  // NB the spec calls 08.jpg "the final portrait image", but the file is landscape (1770×1000) —
+  // shown whole at full width; flagged to the client.
+  "the-study": [
+    { kind: "intro", image: ts(3) }, // 03 copy.jpg
+    { kind: "full", image: ts(2) }, // 02 copy.jpg
+    { kind: "text", image: ts(7), panel: "concept", tone: "black", side: "right" }, // 07.jpg
+    { kind: "row", images: [ts(4), ts(6)] }, // 04.jpg, 06.jpg
+    { kind: "text", image: ts(5), panel: "story", tone: "sky", side: "right" }, // 05.jpg
+    { kind: "full", image: ts(8) }, // 08.jpg
+  ],
   "shepherds-bush": [
     { kind: "intro", image: sb(2) },
     { kind: "full", image: sb(1) }, // 9153 shown whole (07/10: project photos are never cropped)

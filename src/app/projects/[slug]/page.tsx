@@ -22,7 +22,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
         path: `/projects/${p.slug}/`,
         og: p.slug,
         title: p.title,
-        description: `${p.title} by KARTÚ — “${p.conceptName}”. ${p.concept} ${p.scope.split(" — ")[0]}, from concept to implementation.`,
+        // a concept-only project (The Study) doesn't claim "to implementation"
+        description: `${p.title} by KARTÚ — “${p.conceptName}”. ${p.concept} ${p.scope.split(" — ")[0]}${p.scope.startsWith("Full-Service") ? ", from concept to implementation" : ""}.`,
       })
     : {};
 }

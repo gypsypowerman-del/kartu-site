@@ -330,6 +330,37 @@ export const projects: Project[] = [
     "heroPosition": "center 64%"
   },
   {
+    // Client spec 27/11 ("KARTÚ The Study — Website Update & Project Page Specification").
+    // A concept-only project (renders). Hand-tuned sequence in immersive.ts; files keep the client's numbers
+    // (the-study-NN = NN.jpg / "NN copy.jpg" from "Concept 1.zip"; 02_2 not used).
+    "slug": "the-study",
+    "title": "The Study",
+    "location": "London, UK",
+    "year": "2025",
+    "size": "37 sqm",
+    "scope": "Concept Interior Design — Concept Development, Spatial Planning",
+    "thumb": "/images/photos/the-study-03.jpg",
+    "index": "/images/photos/the-study-03.jpg",
+    "indexImages": [
+      "/images/photos/the-study-02.jpg",
+      "/images/photos/the-study-03.jpg"
+    ],
+    "hero": "/images/photos/the-study-02.jpg",
+    "conceptName": "The Art of Contemplation",
+    "concept": "A private London retreat for thought and creativity.",
+    "conceptText": "Conceived as a space for thought and creative exploration, the interior embraces the depth and intimacy of a darker palette. Rich green tones envelop the room, while reflective surfaces, tactile textures and sculptural lighting introduce a subtle sense of mystery. The interplay of light and shadow creates an atmosphere that invites curiosity, encourages reflection and leaves room for imagination.",
+    "story": "Envisioned as a private office in London, The Study explores the idea of a workspace that feels less conventional and more personal — a place to read, reflect, develop ideas and find inspiration. A sculptural desk, a library and an intimate seating area create distinct settings for different ways of thinking. Rather than relying on the familiar language of an office, the design draws on the atmosphere of a private library, balancing functionality with character and quiet sophistication.",
+    "gallery": [
+      "/images/photos/the-study-02.jpg",
+      "/images/photos/the-study-07.jpg",
+      "/images/photos/the-study-04.jpg",
+      "/images/photos/the-study-06.jpg",
+      "/images/photos/the-study-05.jpg",
+      "/images/photos/the-study-08.jpg"
+    ],
+    "layout": []
+  },
+  {
     "slug": "family-house",
     "title": "Family House",
     "location": "Kaunas, Lithuania",
@@ -463,11 +494,11 @@ export const projects: Project[] = [
   }
 ];
 
-/** Order on the Projects page (client 10/11, second round). */
-export const indexOrder = ["shepherds-bush", "jewellery-studio", "city-bay", "family-house", "riverside-apartment", "sea-side"];
+/** Order on the Projects page and of "Next project" (client 27/11, The Study spec: one sequence for Home, Projects and Next project). */
+export const indexOrder = ["shepherds-bush", "jewellery-studio", "city-bay", "the-study", "family-house", "riverside-apartment", "sea-side"];
 
-/** Order of the projects on Home (client, 10/11). "Next project" keeps the order of `projects`. */
-export const homeOrder = ["shepherds-bush", "jewellery-studio", "city-bay", "riverside-apartment", "family-house", "sea-side"];
+/** Order of the projects on Home — since 27/11 the same sequence as the Projects page (client, The Study spec). */
+export const homeOrder = indexOrder;
 
 export const services = [
   "Full-Service Interior Design",
